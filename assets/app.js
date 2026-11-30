@@ -53,7 +53,7 @@
   }
   tabs.forEach(function (t, k) { t.addEventListener('click', function () { show(k); }); });
   show(0);
-  if (!calm) requestAnimationFrame(function tick(now) {
+  if (!calm && tabs.length > 1) requestAnimationFrame(function tick(now) {
     if (last !== null && heroSeen && !document.hidden) clock += Math.min(now - last, 100) / 1000;
     last = now;
     var span = films[cur].duration || 6;
@@ -74,7 +74,7 @@
     var h = window.innerHeight, y = window.scrollY;
     var p = morph.matches && !calm ? clamp(y / (hero.offsetHeight - h || 1)) : 0;
     hero.style.setProperty('--p', p.toFixed(4));
-    tabBox.classList.toggle('gone', p > 0.34); after.classList.toggle('live', p > 0.75);
+    if (tabBox) tabBox.classList.toggle('gone', p > 0.34); after.classList.toggle('live', p > 0.75);
     $('.title').style.visibility = p > 0.5 ? 'hidden' : '';
     hdr.classList.toggle('solid', y > hero.offsetHeight - 100);
     if (words.length) {
