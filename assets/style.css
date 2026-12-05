@@ -143,7 +143,7 @@ section.s{position:relative;padding-block:clamp(100px,14vw,210px)}
 .trio figure:nth-child(1){margin-top:11vw}
 .trio figure:nth-child(3){margin-top:19vw}
 .trio img{width:100%;height:118%;object-fit:cover;filter:saturate(.72) brightness(.88);transform:translateY(calc(var(--y,0) * -15.2%));will-change:transform}
-.pillars{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(100px,12vw,190px)}
+.pillars{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(100px,12vw,190px)}
 .pillars li{position:relative;padding-top:34px;padding-inline-end:34px}
 .pillars li::before{content:"";position:absolute;inset-inline:0;top:0;height:1px;background:var(--line);transform-origin:left;transition:transform 1.5s var(--ease)}
 :dir(rtl) .pillars li::before{transform-origin:right}
@@ -152,7 +152,7 @@ section.s{position:relative;padding-block:clamp(100px,14vw,210px)}
 .pillars small{font:italic 300 54px/1 "Cormorant Garamond",serif;color:var(--gold);direction:ltr;display:inline-block}
 .pillars h3{font-size:clamp(26px,2.3vw,38px);margin-top:26px}
 .pillars p{color:var(--mute);margin-top:12px;font-size:15px}
-@media (max-width:900px){.pillars{grid-template-columns:1fr 1fr;row-gap:48px}.trio{grid-template-columns:1fr 1fr;margin-top:70px}.trio figure:nth-child(1){margin-top:50px}.trio figure:nth-child(2){margin-top:0}.trio figure:nth-child(3){display:none}}
+@media (max-width:900px){.pillars{grid-template-columns:1fr;row-gap:48px}.trio{grid-template-columns:1fr 1fr;margin-top:70px}.trio figure:nth-child(1){margin-top:50px}.trio figure:nth-child(2){margin-top:0}.trio figure:nth-child(3){display:none}}
 @media (max-width:520px){.pillars{grid-template-columns:1fr}}
 
 /* projects: a sideways walk past the buildings */

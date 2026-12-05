@@ -205,7 +205,7 @@
     view(n + (rtl ? -d : d));
   });
 
-  /* request form: opens Telegram / WhatsApp / e-mail with the filled message */
+  /* request form: opens Telegram / e-mail with the filled message */
   var form = $('#request');
   form.addEventListener('submit', function (e) {
     e.preventDefault();
@@ -217,6 +217,6 @@
     });
     var via = (e.submitter && e.submitter.value) || 'tg', text = encodeURIComponent(lines.join('\n'));
     if (via === 'mail') { location.href = 'mailto:' + form.dataset.mail + '?subject=' + encodeURIComponent(form.dataset.title) + '&body=' + text; return; }
-    window.open(via === 'wa' ? 'https://wa.me/' + form.dataset.wa + '?text=' + text : 'https://t.me/' + form.dataset.tg + '?text=' + text, '_blank', 'noopener');
+    window.open('https://t.me/' + form.dataset.tg + '?text=' + text, '_blank', 'noopener');
   });
 })();
